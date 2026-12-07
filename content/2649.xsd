@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <schema xmlns="http://www.w3.org/2001/XMLSchema"
         xmlns:meta="https://api.nav.gov.hu/definitions/form_xsd_metaschema/1.0"
-        xmlns:tns="https://soap.api.nav.gov.hu/definitions/model/2.0/2649/1.0.0"
+        xmlns:tns="https://soap.api.nav.gov.hu/definitions/model/2.0/2649/2.0.0"
         xmlns:xs="http://www.w3.org/2001/XMLSchema"
         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-        targetNamespace="https://soap.api.nav.gov.hu/definitions/model/2.0/2649/1.0.0">
+        targetNamespace="https://soap.api.nav.gov.hu/definitions/model/2.0/2649/2.0.0">
    <import namespace="https://api.nav.gov.hu/definitions/form_xsd_metaschema/1.0"
            schemaLocation="form_xsd_metaschema.xsd"/>
    <element name="Doc_2649"
@@ -37,1827 +37,1827 @@
       <restriction base="xs:string">
          <enumeration value="0101">
             <annotation>
-               <documentation>0101</documentation>
+               <documentation>0101=jan. 1.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0102">
             <annotation>
-               <documentation>0102</documentation>
+               <documentation>0102=jan. 2.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0103">
             <annotation>
-               <documentation>0103</documentation>
+               <documentation>0103=jan. 3.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0104">
             <annotation>
-               <documentation>0104</documentation>
+               <documentation>0104=jan. 4.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0105">
             <annotation>
-               <documentation>0105</documentation>
+               <documentation>0105=jan. 5.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0106">
             <annotation>
-               <documentation>0106</documentation>
+               <documentation>0106=jan. 6.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0107">
             <annotation>
-               <documentation>0107</documentation>
+               <documentation>0107=jan. 7.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0108">
             <annotation>
-               <documentation>0108</documentation>
+               <documentation>0108=jan. 8.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0109">
             <annotation>
-               <documentation>0109</documentation>
+               <documentation>0109=jan. 9.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0110">
             <annotation>
-               <documentation>0110</documentation>
+               <documentation>0110=jan. 10.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0111">
             <annotation>
-               <documentation>0111</documentation>
+               <documentation>0111=jan. 11.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0112">
             <annotation>
-               <documentation>0112</documentation>
+               <documentation>0112=jan. 12.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0113">
             <annotation>
-               <documentation>0113</documentation>
+               <documentation>0113=jan. 13.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0114">
             <annotation>
-               <documentation>0114</documentation>
+               <documentation>0114=jan. 14.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0115">
             <annotation>
-               <documentation>0115</documentation>
+               <documentation>0115=jan. 15.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0116">
             <annotation>
-               <documentation>0116</documentation>
+               <documentation>0116=jan. 16.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0117">
             <annotation>
-               <documentation>0117</documentation>
+               <documentation>0117=jan. 17.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0118">
             <annotation>
-               <documentation>0118</documentation>
+               <documentation>0118=jan. 18.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0119">
             <annotation>
-               <documentation>0119</documentation>
+               <documentation>0119=jan. 19.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0120">
             <annotation>
-               <documentation>0120</documentation>
+               <documentation>0120=jan. 20.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0121">
             <annotation>
-               <documentation>0121</documentation>
+               <documentation>0121=jan. 21.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0122">
             <annotation>
-               <documentation>0122</documentation>
+               <documentation>0122=jan. 22.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0123">
             <annotation>
-               <documentation>0123</documentation>
+               <documentation>0123=jan. 23.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0124">
             <annotation>
-               <documentation>0124</documentation>
+               <documentation>0124=jan. 24.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0125">
             <annotation>
-               <documentation>0125</documentation>
+               <documentation>0125=jan. 25.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0126">
             <annotation>
-               <documentation>0126</documentation>
+               <documentation>0126=jan. 26.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0127">
             <annotation>
-               <documentation>0127</documentation>
+               <documentation>0127=jan. 27.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0128">
             <annotation>
-               <documentation>0128</documentation>
+               <documentation>0128=jan. 28.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0129">
             <annotation>
-               <documentation>0129</documentation>
+               <documentation>0129=jan. 29.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0130">
             <annotation>
-               <documentation>0130</documentation>
+               <documentation>0130=jan. 30.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0131">
             <annotation>
-               <documentation>0131</documentation>
+               <documentation>0131=jan. 31.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0201">
             <annotation>
-               <documentation>0201</documentation>
+               <documentation>0201=febr. 1.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0202">
             <annotation>
-               <documentation>0202</documentation>
+               <documentation>0202=febr. 2.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0203">
             <annotation>
-               <documentation>0203</documentation>
+               <documentation>0203=febr. 3.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0204">
             <annotation>
-               <documentation>0204</documentation>
+               <documentation>0204=febr. 4.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0205">
             <annotation>
-               <documentation>0205</documentation>
+               <documentation>0205=febr. 5.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0206">
             <annotation>
-               <documentation>0206</documentation>
+               <documentation>0206=febr. 6.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0207">
             <annotation>
-               <documentation>0207</documentation>
+               <documentation>0207=febr. 7.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0208">
             <annotation>
-               <documentation>0208</documentation>
+               <documentation>0208=febr. 8.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0209">
             <annotation>
-               <documentation>0209</documentation>
+               <documentation>0209=febr. 9.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0210">
             <annotation>
-               <documentation>0210</documentation>
+               <documentation>0210=febr. 10.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0211">
             <annotation>
-               <documentation>0211</documentation>
+               <documentation>0211=febr. 11.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0212">
             <annotation>
-               <documentation>0212</documentation>
+               <documentation>0212=febr. 12.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0213">
             <annotation>
-               <documentation>0213</documentation>
+               <documentation>0213=febr. 13.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0214">
             <annotation>
-               <documentation>0214</documentation>
+               <documentation>0214=febr. 14.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0215">
             <annotation>
-               <documentation>0215</documentation>
+               <documentation>0215=febr. 15.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0216">
             <annotation>
-               <documentation>0216</documentation>
+               <documentation>0216=febr. 16.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0217">
             <annotation>
-               <documentation>0217</documentation>
+               <documentation>0217=febr. 17.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0218">
             <annotation>
-               <documentation>0218</documentation>
+               <documentation>0218=febr. 18.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0219">
             <annotation>
-               <documentation>0219</documentation>
+               <documentation>0219=febr. 19.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0220">
             <annotation>
-               <documentation>0220</documentation>
+               <documentation>0220=febr. 20.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0221">
             <annotation>
-               <documentation>0221</documentation>
+               <documentation>0221=febr. 21.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0222">
             <annotation>
-               <documentation>0222</documentation>
+               <documentation>0222=febr. 22.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0223">
             <annotation>
-               <documentation>0223</documentation>
+               <documentation>0223=febr. 23.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0224">
             <annotation>
-               <documentation>0224</documentation>
+               <documentation>0224=febr. 24.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0225">
             <annotation>
-               <documentation>0225</documentation>
+               <documentation>0225=febr. 25.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0226">
             <annotation>
-               <documentation>0226</documentation>
+               <documentation>0226=febr. 26.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0227">
             <annotation>
-               <documentation>0227</documentation>
+               <documentation>0227=febr. 27.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0228">
             <annotation>
-               <documentation>0228</documentation>
+               <documentation>0228=febr. 28.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0229">
             <annotation>
-               <documentation>0229</documentation>
+               <documentation>0229=febr. 29.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0301">
             <annotation>
-               <documentation>0301</documentation>
+               <documentation>0301=márc. 1.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0302">
             <annotation>
-               <documentation>0302</documentation>
+               <documentation>0302=márc. 2.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0303">
             <annotation>
-               <documentation>0303</documentation>
+               <documentation>0303=márc. 3.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0304">
             <annotation>
-               <documentation>0304</documentation>
+               <documentation>0304=márc. 4.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0305">
             <annotation>
-               <documentation>0305</documentation>
+               <documentation>0305=márc. 5.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0306">
             <annotation>
-               <documentation>0306</documentation>
+               <documentation>0306=márc. 6.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0307">
             <annotation>
-               <documentation>0307</documentation>
+               <documentation>0307=márc. 7.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0308">
             <annotation>
-               <documentation>0308</documentation>
+               <documentation>0308=márc. 8.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0309">
             <annotation>
-               <documentation>0309</documentation>
+               <documentation>0309=márc. 9.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0310">
             <annotation>
-               <documentation>0310</documentation>
+               <documentation>0310=márc. 10.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0311">
             <annotation>
-               <documentation>0311</documentation>
+               <documentation>0311=márc. 11.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0312">
             <annotation>
-               <documentation>0312</documentation>
+               <documentation>0312=márc. 12.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0313">
             <annotation>
-               <documentation>0313</documentation>
+               <documentation>0313=márc. 13.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0314">
             <annotation>
-               <documentation>0314</documentation>
+               <documentation>0314=márc. 14.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0315">
             <annotation>
-               <documentation>0315</documentation>
+               <documentation>0315=márc. 15.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0316">
             <annotation>
-               <documentation>0316</documentation>
+               <documentation>0316=márc. 16.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0317">
             <annotation>
-               <documentation>0317</documentation>
+               <documentation>0317=márc. 17.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0318">
             <annotation>
-               <documentation>0318</documentation>
+               <documentation>0318=márc. 18.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0319">
             <annotation>
-               <documentation>0319</documentation>
+               <documentation>0319=márc. 19.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0320">
             <annotation>
-               <documentation>0320</documentation>
+               <documentation>0320=márc. 20.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0321">
             <annotation>
-               <documentation>0321</documentation>
+               <documentation>0321=márc. 21.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0322">
             <annotation>
-               <documentation>0322</documentation>
+               <documentation>0322=márc. 22.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0323">
             <annotation>
-               <documentation>0323</documentation>
+               <documentation>0323=márc. 23.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0324">
             <annotation>
-               <documentation>0324</documentation>
+               <documentation>0324=márc. 24.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0325">
             <annotation>
-               <documentation>0325</documentation>
+               <documentation>0325=márc. 25.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0326">
             <annotation>
-               <documentation>0326</documentation>
+               <documentation>0326=márc. 26.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0327">
             <annotation>
-               <documentation>0327</documentation>
+               <documentation>0327=márc. 27.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0328">
             <annotation>
-               <documentation>0328</documentation>
+               <documentation>0328=márc. 28.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0329">
             <annotation>
-               <documentation>0329</documentation>
+               <documentation>0329=márc. 29.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0330">
             <annotation>
-               <documentation>0330</documentation>
+               <documentation>0330=márc. 30.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0331">
             <annotation>
-               <documentation>0331</documentation>
+               <documentation>0331=márc. 31.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0401">
             <annotation>
-               <documentation>0401</documentation>
+               <documentation>0401=ápr. 1.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0402">
             <annotation>
-               <documentation>0402</documentation>
+               <documentation>0402=ápr. 2.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0403">
             <annotation>
-               <documentation>0403</documentation>
+               <documentation>0403=ápr. 3.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0404">
             <annotation>
-               <documentation>0404</documentation>
+               <documentation>0404=ápr. 4.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0405">
             <annotation>
-               <documentation>0405</documentation>
+               <documentation>0405=ápr. 5.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0406">
             <annotation>
-               <documentation>0406</documentation>
+               <documentation>0406=ápr. 6.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0407">
             <annotation>
-               <documentation>0407</documentation>
+               <documentation>0407=ápr. 7.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0408">
             <annotation>
-               <documentation>0408</documentation>
+               <documentation>0408=ápr. 8.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0409">
             <annotation>
-               <documentation>0409</documentation>
+               <documentation>0409=ápr. 9.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0410">
             <annotation>
-               <documentation>0410</documentation>
+               <documentation>0410=ápr. 10.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0411">
             <annotation>
-               <documentation>0411</documentation>
+               <documentation>0411=ápr. 11.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0412">
             <annotation>
-               <documentation>0412</documentation>
+               <documentation>0412=ápr. 12.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0413">
             <annotation>
-               <documentation>0413</documentation>
+               <documentation>0413=ápr. 13.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0414">
             <annotation>
-               <documentation>0414</documentation>
+               <documentation>0414=ápr. 14.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0415">
             <annotation>
-               <documentation>0415</documentation>
+               <documentation>0415=ápr. 15.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0416">
             <annotation>
-               <documentation>0416</documentation>
+               <documentation>0416=ápr. 16.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0417">
             <annotation>
-               <documentation>0417</documentation>
+               <documentation>0417=ápr. 17.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0418">
             <annotation>
-               <documentation>0418</documentation>
+               <documentation>0418=ápr. 18.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0419">
             <annotation>
-               <documentation>0419</documentation>
+               <documentation>0419=ápr. 19.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0420">
             <annotation>
-               <documentation>0420</documentation>
+               <documentation>0420=ápr. 20.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0421">
             <annotation>
-               <documentation>0421</documentation>
+               <documentation>0421=ápr. 21.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0422">
             <annotation>
-               <documentation>0422</documentation>
+               <documentation>0422=ápr. 22.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0423">
             <annotation>
-               <documentation>0423</documentation>
+               <documentation>0423=ápr. 23.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0424">
             <annotation>
-               <documentation>0424</documentation>
+               <documentation>0424=ápr. 24.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0425">
             <annotation>
-               <documentation>0425</documentation>
+               <documentation>0425=ápr. 25.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0426">
             <annotation>
-               <documentation>0426</documentation>
+               <documentation>0426=ápr. 26.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0427">
             <annotation>
-               <documentation>0427</documentation>
+               <documentation>0427=ápr. 27.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0428">
             <annotation>
-               <documentation>0428</documentation>
+               <documentation>0428=ápr. 28.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0429">
             <annotation>
-               <documentation>0429</documentation>
+               <documentation>0429=ápr. 29.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0430">
             <annotation>
-               <documentation>0430</documentation>
+               <documentation>0430=ápr. 30.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0501">
             <annotation>
-               <documentation>0501</documentation>
+               <documentation>0501=máj. 1.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0502">
             <annotation>
-               <documentation>0502</documentation>
+               <documentation>0502=máj. 2.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0503">
             <annotation>
-               <documentation>0503</documentation>
+               <documentation>0503=máj. 3.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0504">
             <annotation>
-               <documentation>0504</documentation>
+               <documentation>0504=máj. 4.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0505">
             <annotation>
-               <documentation>0505</documentation>
+               <documentation>0505=máj. 5.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0506">
             <annotation>
-               <documentation>0506</documentation>
+               <documentation>0506=máj. 6.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0507">
             <annotation>
-               <documentation>0507</documentation>
+               <documentation>0507=máj. 7.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0508">
             <annotation>
-               <documentation>0508</documentation>
+               <documentation>0508=máj. 8.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0509">
             <annotation>
-               <documentation>0509</documentation>
+               <documentation>0509=máj. 9.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0510">
             <annotation>
-               <documentation>0510</documentation>
+               <documentation>0510=máj. 10.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0511">
             <annotation>
-               <documentation>0511</documentation>
+               <documentation>0511=máj. 11.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0512">
             <annotation>
-               <documentation>0512</documentation>
+               <documentation>0512=máj. 12.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0513">
             <annotation>
-               <documentation>0513</documentation>
+               <documentation>0513=máj. 13.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0514">
             <annotation>
-               <documentation>0514</documentation>
+               <documentation>0514=máj. 14.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0515">
             <annotation>
-               <documentation>0515</documentation>
+               <documentation>0515=máj. 15.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0516">
             <annotation>
-               <documentation>0516</documentation>
+               <documentation>0516=máj. 16.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0517">
             <annotation>
-               <documentation>0517</documentation>
+               <documentation>0517=máj. 17.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0518">
             <annotation>
-               <documentation>0518</documentation>
+               <documentation>0518=máj. 18.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0519">
             <annotation>
-               <documentation>0519</documentation>
+               <documentation>0519=máj. 19.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0520">
             <annotation>
-               <documentation>0520</documentation>
+               <documentation>0520=máj. 20.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0521">
             <annotation>
-               <documentation>0521</documentation>
+               <documentation>0521=máj. 21.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0522">
             <annotation>
-               <documentation>0522</documentation>
+               <documentation>0522=máj. 22.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0523">
             <annotation>
-               <documentation>0523</documentation>
+               <documentation>0523=máj. 23.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0524">
             <annotation>
-               <documentation>0524</documentation>
+               <documentation>0524=máj. 24.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0525">
             <annotation>
-               <documentation>0525</documentation>
+               <documentation>0525=máj. 25.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0526">
             <annotation>
-               <documentation>0526</documentation>
+               <documentation>0526=máj. 26.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0527">
             <annotation>
-               <documentation>0527</documentation>
+               <documentation>0527=máj. 27.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0528">
             <annotation>
-               <documentation>0528</documentation>
+               <documentation>0528=máj. 28.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0529">
             <annotation>
-               <documentation>0529</documentation>
+               <documentation>0529=máj. 29.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0530">
             <annotation>
-               <documentation>0530</documentation>
+               <documentation>0530=máj. 30.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0531">
             <annotation>
-               <documentation>0531</documentation>
+               <documentation>0531=máj. 31.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0601">
             <annotation>
-               <documentation>0601</documentation>
+               <documentation>0601=jún. 1.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0602">
             <annotation>
-               <documentation>0602</documentation>
+               <documentation>0602=jún. 2.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0603">
             <annotation>
-               <documentation>0603</documentation>
+               <documentation>0603=jún. 3.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0604">
             <annotation>
-               <documentation>0604</documentation>
+               <documentation>0604=jún. 4.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0605">
             <annotation>
-               <documentation>0605</documentation>
+               <documentation>0605=jún. 5.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0606">
             <annotation>
-               <documentation>0606</documentation>
+               <documentation>0606=jún. 6.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0607">
             <annotation>
-               <documentation>0607</documentation>
+               <documentation>0607=jún. 7.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0608">
             <annotation>
-               <documentation>0608</documentation>
+               <documentation>0608=jún. 8.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0609">
             <annotation>
-               <documentation>0609</documentation>
+               <documentation>0609=jún. 9.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0610">
             <annotation>
-               <documentation>0610</documentation>
+               <documentation>0610=jún. 10.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0611">
             <annotation>
-               <documentation>0611</documentation>
+               <documentation>0611=jún. 11.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0612">
             <annotation>
-               <documentation>0612</documentation>
+               <documentation>0612=jún. 12.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0613">
             <annotation>
-               <documentation>0613</documentation>
+               <documentation>0613=jún. 13.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0614">
             <annotation>
-               <documentation>0614</documentation>
+               <documentation>0614=jún. 14.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0615">
             <annotation>
-               <documentation>0615</documentation>
+               <documentation>0615=jún. 15.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0616">
             <annotation>
-               <documentation>0616</documentation>
+               <documentation>0616=jún. 16.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0617">
             <annotation>
-               <documentation>0617</documentation>
+               <documentation>0617=jún. 17.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0618">
             <annotation>
-               <documentation>0618</documentation>
+               <documentation>0618=jún. 18.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0619">
             <annotation>
-               <documentation>0619</documentation>
+               <documentation>0619=jún. 19.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0620">
             <annotation>
-               <documentation>0620</documentation>
+               <documentation>0620=jún. 20.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0621">
             <annotation>
-               <documentation>0621</documentation>
+               <documentation>0621=jún. 21.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0622">
             <annotation>
-               <documentation>0622</documentation>
+               <documentation>0622=jún. 22.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0623">
             <annotation>
-               <documentation>0623</documentation>
+               <documentation>0623=jún. 23.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0624">
             <annotation>
-               <documentation>0624</documentation>
+               <documentation>0624=jún. 24.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0625">
             <annotation>
-               <documentation>0625</documentation>
+               <documentation>0625=jún. 25.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0626">
             <annotation>
-               <documentation>0626</documentation>
+               <documentation>0626=jún. 26.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0627">
             <annotation>
-               <documentation>0627</documentation>
+               <documentation>0627=jún. 27.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0628">
             <annotation>
-               <documentation>0628</documentation>
+               <documentation>0628=jún. 28.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0629">
             <annotation>
-               <documentation>0629</documentation>
+               <documentation>0629=jún. 29.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0630">
             <annotation>
-               <documentation>0630</documentation>
+               <documentation>0630=jún. 30.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0701">
             <annotation>
-               <documentation>0701</documentation>
+               <documentation>0701=júl. 1.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0702">
             <annotation>
-               <documentation>0702</documentation>
+               <documentation>0702=júl. 2.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0703">
             <annotation>
-               <documentation>0703</documentation>
+               <documentation>0703=júl. 3.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0704">
             <annotation>
-               <documentation>0704</documentation>
+               <documentation>0704=júl. 4.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0705">
             <annotation>
-               <documentation>0705</documentation>
+               <documentation>0705=júl. 5.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0706">
             <annotation>
-               <documentation>0706</documentation>
+               <documentation>0706=júl. 6.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0707">
             <annotation>
-               <documentation>0707</documentation>
+               <documentation>0707=júl. 7.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0708">
             <annotation>
-               <documentation>0708</documentation>
+               <documentation>0708=júl. 8.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0709">
             <annotation>
-               <documentation>0709</documentation>
+               <documentation>0709=júl. 9.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0710">
             <annotation>
-               <documentation>0710</documentation>
+               <documentation>0710=júl. 10.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0711">
             <annotation>
-               <documentation>0711</documentation>
+               <documentation>0711=júl. 11.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0712">
             <annotation>
-               <documentation>0712</documentation>
+               <documentation>0712=júl. 12.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0713">
             <annotation>
-               <documentation>0713</documentation>
+               <documentation>0713=júl. 13.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0714">
             <annotation>
-               <documentation>0714</documentation>
+               <documentation>0714=júl. 14.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0715">
             <annotation>
-               <documentation>0715</documentation>
+               <documentation>0715=júl. 15.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0716">
             <annotation>
-               <documentation>0716</documentation>
+               <documentation>0716=júl. 16.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0717">
             <annotation>
-               <documentation>0717</documentation>
+               <documentation>0717=júl. 17.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0718">
             <annotation>
-               <documentation>0718</documentation>
+               <documentation>0718=júl. 18.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0719">
             <annotation>
-               <documentation>0719</documentation>
+               <documentation>0719=júl. 19.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0720">
             <annotation>
-               <documentation>0720</documentation>
+               <documentation>0720=júl. 20.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0721">
             <annotation>
-               <documentation>0721</documentation>
+               <documentation>0721=júl. 21.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0722">
             <annotation>
-               <documentation>0722</documentation>
+               <documentation>0722=júl. 22.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0723">
             <annotation>
-               <documentation>0723</documentation>
+               <documentation>0723=júl. 23.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0724">
             <annotation>
-               <documentation>0724</documentation>
+               <documentation>0724=júl. 24.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0725">
             <annotation>
-               <documentation>0725</documentation>
+               <documentation>0725=júl. 25.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0726">
             <annotation>
-               <documentation>0726</documentation>
+               <documentation>0726=júl. 26.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0727">
             <annotation>
-               <documentation>0727</documentation>
+               <documentation>0727=júl. 27.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0728">
             <annotation>
-               <documentation>0728</documentation>
+               <documentation>0728=júl. 28.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0729">
             <annotation>
-               <documentation>0729</documentation>
+               <documentation>0729=júl. 29.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0730">
             <annotation>
-               <documentation>0730</documentation>
+               <documentation>0730=júl. 30.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0731">
             <annotation>
-               <documentation>0731</documentation>
+               <documentation>0731=júl. 31.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0801">
             <annotation>
-               <documentation>0801</documentation>
+               <documentation>0801=aug. 1.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0802">
             <annotation>
-               <documentation>0802</documentation>
+               <documentation>0802=aug. 2.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0803">
             <annotation>
-               <documentation>0803</documentation>
+               <documentation>0803=aug. 3.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0804">
             <annotation>
-               <documentation>0804</documentation>
+               <documentation>0804=aug. 4.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0805">
             <annotation>
-               <documentation>0805</documentation>
+               <documentation>0805=aug. 5.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0806">
             <annotation>
-               <documentation>0806</documentation>
+               <documentation>0806=aug. 6.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0807">
             <annotation>
-               <documentation>0807</documentation>
+               <documentation>0807=aug. 7.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0808">
             <annotation>
-               <documentation>0808</documentation>
+               <documentation>0808=aug. 8.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0809">
             <annotation>
-               <documentation>0809</documentation>
+               <documentation>0809=aug. 9.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0810">
             <annotation>
-               <documentation>0810</documentation>
+               <documentation>0810=aug. 10.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0811">
             <annotation>
-               <documentation>0811</documentation>
+               <documentation>0811=aug. 11.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0812">
             <annotation>
-               <documentation>0812</documentation>
+               <documentation>0812=aug. 12.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0813">
             <annotation>
-               <documentation>0813</documentation>
+               <documentation>0813=aug. 13.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0814">
             <annotation>
-               <documentation>0814</documentation>
+               <documentation>0814=aug. 14.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0815">
             <annotation>
-               <documentation>0815</documentation>
+               <documentation>0815=aug. 15.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0816">
             <annotation>
-               <documentation>0816</documentation>
+               <documentation>0816=aug. 16.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0817">
             <annotation>
-               <documentation>0817</documentation>
+               <documentation>0817=aug. 17.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0818">
             <annotation>
-               <documentation>0818</documentation>
+               <documentation>0818=aug. 18.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0819">
             <annotation>
-               <documentation>0819</documentation>
+               <documentation>0819=aug. 19.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0820">
             <annotation>
-               <documentation>0820</documentation>
+               <documentation>0820=aug. 20.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0821">
             <annotation>
-               <documentation>0821</documentation>
+               <documentation>0821=aug. 21.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0822">
             <annotation>
-               <documentation>0822</documentation>
+               <documentation>0822=aug. 22.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0823">
             <annotation>
-               <documentation>0823</documentation>
+               <documentation>0823=aug. 23.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0824">
             <annotation>
-               <documentation>0824</documentation>
+               <documentation>0824=aug. 24.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0825">
             <annotation>
-               <documentation>0825</documentation>
+               <documentation>0825=aug. 25.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0826">
             <annotation>
-               <documentation>0826</documentation>
+               <documentation>0826=aug. 26.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0827">
             <annotation>
-               <documentation>0827</documentation>
+               <documentation>0827=aug. 27.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0828">
             <annotation>
-               <documentation>0828</documentation>
+               <documentation>0828=aug. 28.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0829">
             <annotation>
-               <documentation>0829</documentation>
+               <documentation>0829=aug. 29.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0830">
             <annotation>
-               <documentation>0830</documentation>
+               <documentation>0830=aug. 30.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0831">
             <annotation>
-               <documentation>0831</documentation>
+               <documentation>0831=aug. 31.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0901">
             <annotation>
-               <documentation>0901</documentation>
+               <documentation>0901=szept. 1.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0902">
             <annotation>
-               <documentation>0902</documentation>
+               <documentation>0902=szept. 2.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0903">
             <annotation>
-               <documentation>0903</documentation>
+               <documentation>0903=szept. 3.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0904">
             <annotation>
-               <documentation>0904</documentation>
+               <documentation>0904=szept. 4.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0905">
             <annotation>
-               <documentation>0905</documentation>
+               <documentation>0905=szept. 5.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0906">
             <annotation>
-               <documentation>0906</documentation>
+               <documentation>0906=szept. 6.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0907">
             <annotation>
-               <documentation>0907</documentation>
+               <documentation>0907=szept. 7.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0908">
             <annotation>
-               <documentation>0908</documentation>
+               <documentation>0908=szept. 8.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0909">
             <annotation>
-               <documentation>0909</documentation>
+               <documentation>0909=szept. 9.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0910">
             <annotation>
-               <documentation>0910</documentation>
+               <documentation>0910=szept. 10.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0911">
             <annotation>
-               <documentation>0911</documentation>
+               <documentation>0911=szept. 11.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0912">
             <annotation>
-               <documentation>0912</documentation>
+               <documentation>0912=szept. 12.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0913">
             <annotation>
-               <documentation>0913</documentation>
+               <documentation>0913=szept. 13.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0914">
             <annotation>
-               <documentation>0914</documentation>
+               <documentation>0914=szept. 14.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0915">
             <annotation>
-               <documentation>0915</documentation>
+               <documentation>0915=szept. 15.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0916">
             <annotation>
-               <documentation>0916</documentation>
+               <documentation>0916=szept. 16.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0917">
             <annotation>
-               <documentation>0917</documentation>
+               <documentation>0917=szept. 17.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0918">
             <annotation>
-               <documentation>0918</documentation>
+               <documentation>0918=szept. 18.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0919">
             <annotation>
-               <documentation>0919</documentation>
+               <documentation>0919=szept. 19.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0920">
             <annotation>
-               <documentation>0920</documentation>
+               <documentation>0920=szept. 20.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0921">
             <annotation>
-               <documentation>0921</documentation>
+               <documentation>0921=szept. 21.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0922">
             <annotation>
-               <documentation>0922</documentation>
+               <documentation>0922=szept. 22.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0923">
             <annotation>
-               <documentation>0923</documentation>
+               <documentation>0923=szept. 23.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0924">
             <annotation>
-               <documentation>0924</documentation>
+               <documentation>0924=szept. 24.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0925">
             <annotation>
-               <documentation>0925</documentation>
+               <documentation>0925=szept. 25.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0926">
             <annotation>
-               <documentation>0926</documentation>
+               <documentation>0926=szept. 26.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0927">
             <annotation>
-               <documentation>0927</documentation>
+               <documentation>0927=szept. 27.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0928">
             <annotation>
-               <documentation>0928</documentation>
+               <documentation>0928=szept. 28.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0929">
             <annotation>
-               <documentation>0929</documentation>
+               <documentation>0929=szept. 29.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="0930">
             <annotation>
-               <documentation>0930</documentation>
+               <documentation>0930=szept. 30.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="1001">
             <annotation>
-               <documentation>1001</documentation>
+               <documentation>1001=okt. 1.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="1002">
             <annotation>
-               <documentation>1002</documentation>
+               <documentation>1002=okt. 2.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="1003">
             <annotation>
-               <documentation>1003</documentation>
+               <documentation>1003=okt. 3.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="1004">
             <annotation>
-               <documentation>1004</documentation>
+               <documentation>1004=okt. 4.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="1005">
             <annotation>
-               <documentation>1005</documentation>
+               <documentation>1005=okt. 5.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="1006">
             <annotation>
-               <documentation>1006</documentation>
+               <documentation>1006=okt. 6.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="1007">
             <annotation>
-               <documentation>1007</documentation>
+               <documentation>1007=okt. 7.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="1008">
             <annotation>
-               <documentation>1008</documentation>
+               <documentation>1008=okt. 8.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="1009">
             <annotation>
-               <documentation>1009</documentation>
+               <documentation>1009=okt. 9.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="1010">
             <annotation>
-               <documentation>1010</documentation>
+               <documentation>1010=okt. 10.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="1011">
             <annotation>
-               <documentation>1011</documentation>
+               <documentation>1011=okt. 11.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="1012">
             <annotation>
-               <documentation>1012</documentation>
+               <documentation>1012=okt. 12.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="1013">
             <annotation>
-               <documentation>1013</documentation>
+               <documentation>1013=okt. 13.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="1014">
             <annotation>
-               <documentation>1014</documentation>
+               <documentation>1014=okt. 14.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="1015">
             <annotation>
-               <documentation>1015</documentation>
+               <documentation>1015=okt. 15.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="1016">
             <annotation>
-               <documentation>1016</documentation>
+               <documentation>1016=okt. 16.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="1017">
             <annotation>
-               <documentation>1017</documentation>
+               <documentation>1017=okt. 17.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="1018">
             <annotation>
-               <documentation>1018</documentation>
+               <documentation>1018=okt. 18.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="1019">
             <annotation>
-               <documentation>1019</documentation>
+               <documentation>1019=okt. 19.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="1020">
             <annotation>
-               <documentation>1020</documentation>
+               <documentation>1020=okt. 20.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="1021">
             <annotation>
-               <documentation>1021</documentation>
+               <documentation>1021=okt. 21.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="1022">
             <annotation>
-               <documentation>1022</documentation>
+               <documentation>1022=okt. 22.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="1023">
             <annotation>
-               <documentation>1023</documentation>
+               <documentation>1023=okt. 23.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="1024">
             <annotation>
-               <documentation>1024</documentation>
+               <documentation>1024=okt. 24.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="1025">
             <annotation>
-               <documentation>1025</documentation>
+               <documentation>1025=okt. 25.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="1026">
             <annotation>
-               <documentation>1026</documentation>
+               <documentation>1026=okt. 26.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="1027">
             <annotation>
-               <documentation>1027</documentation>
+               <documentation>1027=okt. 27.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="1028">
             <annotation>
-               <documentation>1028</documentation>
+               <documentation>1028=okt. 28.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="1029">
             <annotation>
-               <documentation>1029</documentation>
+               <documentation>1029=okt. 29.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="1030">
             <annotation>
-               <documentation>1030</documentation>
+               <documentation>1030=okt. 30.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="1031">
             <annotation>
-               <documentation>1031</documentation>
+               <documentation>1031=okt. 31.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="1101">
             <annotation>
-               <documentation>1101</documentation>
+               <documentation>1101=nov. 1.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="1102">
             <annotation>
-               <documentation>1102</documentation>
+               <documentation>1102=nov. 2.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="1103">
             <annotation>
-               <documentation>1103</documentation>
+               <documentation>1103=nov. 3.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="1104">
             <annotation>
-               <documentation>1104</documentation>
+               <documentation>1104=nov. 4.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="1105">
             <annotation>
-               <documentation>1105</documentation>
+               <documentation>1105=nov. 5.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="1106">
             <annotation>
-               <documentation>1106</documentation>
+               <documentation>1106=nov. 6.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="1107">
             <annotation>
-               <documentation>1107</documentation>
+               <documentation>1107=nov. 7.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="1108">
             <annotation>
-               <documentation>1108</documentation>
+               <documentation>1108=nov. 8.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="1109">
             <annotation>
-               <documentation>1109</documentation>
+               <documentation>1109=nov. 9.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="1110">
             <annotation>
-               <documentation>1110</documentation>
+               <documentation>1110=nov. 10.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="1111">
             <annotation>
-               <documentation>1111</documentation>
+               <documentation>1111=nov. 11.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="1112">
             <annotation>
-               <documentation>1112</documentation>
+               <documentation>1112=nov. 12.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="1113">
             <annotation>
-               <documentation>1113</documentation>
+               <documentation>1113=nov. 13.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="1114">
             <annotation>
-               <documentation>1114</documentation>
+               <documentation>1114=nov. 14.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="1115">
             <annotation>
-               <documentation>1115</documentation>
+               <documentation>1115=nov. 15.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="1116">
             <annotation>
-               <documentation>1116</documentation>
+               <documentation>1116=nov. 16.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="1117">
             <annotation>
-               <documentation>1117</documentation>
+               <documentation>1117=nov. 17.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="1118">
             <annotation>
-               <documentation>1118</documentation>
+               <documentation>1118=nov. 18.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="1119">
             <annotation>
-               <documentation>1119</documentation>
+               <documentation>1119=nov. 19.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="1120">
             <annotation>
-               <documentation>1120</documentation>
+               <documentation>1120=nov. 20.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="1121">
             <annotation>
-               <documentation>1121</documentation>
+               <documentation>1121=nov. 21.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="1122">
             <annotation>
-               <documentation>1122</documentation>
+               <documentation>1122=nov. 22.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="1123">
             <annotation>
-               <documentation>1123</documentation>
+               <documentation>1123=nov. 23.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="1124">
             <annotation>
-               <documentation>1124</documentation>
+               <documentation>1124=nov. 24.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="1125">
             <annotation>
-               <documentation>1125</documentation>
+               <documentation>1125=nov. 25.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="1126">
             <annotation>
-               <documentation>1126</documentation>
+               <documentation>1126=nov. 26.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="1127">
             <annotation>
-               <documentation>1127</documentation>
+               <documentation>1127=nov. 27.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="1128">
             <annotation>
-               <documentation>1128</documentation>
+               <documentation>1128=nov. 28.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="1129">
             <annotation>
-               <documentation>1129</documentation>
+               <documentation>1129=nov. 29.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="1130">
             <annotation>
-               <documentation>1130</documentation>
+               <documentation>1130=nov. 30.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="1201">
             <annotation>
-               <documentation>1201</documentation>
+               <documentation>1201=dec. 1.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="1202">
             <annotation>
-               <documentation>1202</documentation>
+               <documentation>1202=dec. 2.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="1203">
             <annotation>
-               <documentation>1203</documentation>
+               <documentation>1203=dec. 3.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="1204">
             <annotation>
-               <documentation>1204</documentation>
+               <documentation>1204=dec. 4.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="1205">
             <annotation>
-               <documentation>1205</documentation>
+               <documentation>1205=dec. 5.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="1206">
             <annotation>
-               <documentation>1206</documentation>
+               <documentation>1206=dec. 6.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="1207">
             <annotation>
-               <documentation>1207</documentation>
+               <documentation>1207=dec. 7.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="1208">
             <annotation>
-               <documentation>1208</documentation>
+               <documentation>1208=dec. 8.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="1209">
             <annotation>
-               <documentation>1209</documentation>
+               <documentation>1209=dec. 9.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="1210">
             <annotation>
-               <documentation>1210</documentation>
+               <documentation>1210=dec. 10.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="1211">
             <annotation>
-               <documentation>1211</documentation>
+               <documentation>1211=dec. 11.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="1212">
             <annotation>
-               <documentation>1212</documentation>
+               <documentation>1212=dec. 12.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="1213">
             <annotation>
-               <documentation>1213</documentation>
+               <documentation>1213=dec. 13.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="1214">
             <annotation>
-               <documentation>1214</documentation>
+               <documentation>1214=dec. 14.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="1215">
             <annotation>
-               <documentation>1215</documentation>
+               <documentation>1215=dec. 15.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="1216">
             <annotation>
-               <documentation>1216</documentation>
+               <documentation>1216=dec. 16.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="1217">
             <annotation>
-               <documentation>1217</documentation>
+               <documentation>1217=dec. 17.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="1218">
             <annotation>
-               <documentation>1218</documentation>
+               <documentation>1218=dec. 18.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="1219">
             <annotation>
-               <documentation>1219</documentation>
+               <documentation>1219=dec. 19.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="1220">
             <annotation>
-               <documentation>1220</documentation>
+               <documentation>1220=dec. 20.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="1221">
             <annotation>
-               <documentation>1221</documentation>
+               <documentation>1221=dec. 21.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="1222">
             <annotation>
-               <documentation>1222</documentation>
+               <documentation>1222=dec. 22.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="1223">
             <annotation>
-               <documentation>1223</documentation>
+               <documentation>1223=dec. 23.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="1224">
             <annotation>
-               <documentation>1224</documentation>
+               <documentation>1224=dec. 24.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="1225">
             <annotation>
-               <documentation>1225</documentation>
+               <documentation>1225=dec. 25.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="1226">
             <annotation>
-               <documentation>1226</documentation>
+               <documentation>1226=dec. 26.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="1227">
             <annotation>
-               <documentation>1227</documentation>
+               <documentation>1227=dec. 27.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="1228">
             <annotation>
-               <documentation>1228</documentation>
+               <documentation>1228=dec. 28.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="1229">
             <annotation>
-               <documentation>1229</documentation>
+               <documentation>1229=dec. 29.</documentation>
             </annotation>
          </enumeration>
          <enumeration value="1230">
             <annotation>
-               <documentation>1230</documentation>
+               <documentation>1230=dec. 30.</documentation>
             </annotation>
          </enumeration>
       </restriction>
